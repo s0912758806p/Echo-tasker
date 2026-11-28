@@ -72,3 +72,4 @@
 - 2026-11-19: spacing refinements
 - 2026-11-19: spacing refinements
 - 2026-11-25: utility class tweaks
+- 2026-11-28: tokens adjustment
