@@ -5678,3 +5678,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2026-11-29 21:51:02 */
+.card-primary-lg-5102 {
+  margin: 50px;
+  padding: 13px;
+  color: #e0b3c2;
+  background-color: #d680a9;
+  border-radius: 4px;
+  font-size: 22px;
+  box-shadow: 3px 4px 9px rgba(0, 0, 0, 0.8);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
