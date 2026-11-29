@@ -5662,3 +5662,19 @@
     transform: scale(1.07);
   }
 }
+
+/* 2026-11-29 11:07:24 */
+.chip-accent-md-0724 {
+  margin: 5px;
+  padding: 14px;
+  color: #4be525;
+  background-color: #e697d8;
+  border-radius: 12px;
+  font-size: 15px;
+  box-shadow: 1px 5px 2px rgba(0, 0, 0, 0.8);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.09);
+  }
+}
