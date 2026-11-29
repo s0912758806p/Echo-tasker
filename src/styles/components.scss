@@ -5694,3 +5694,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-11-29 22:04:24 */
+.hint-accent-lg-0424 {
+  margin: 46px;
+  padding: 26px;
+  color: #4bb8b4;
+  background-color: #895735;
+  border-radius: 14px;
+  font-size: 15px;
+  box-shadow: 3px 4px 7px rgba(0, 0, 0, 0.8);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
