@@ -5726,3 +5726,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-12-01 04:39:17 */
+.card-accent-lg-3917 {
+  margin: 29px;
+  padding: 7px;
+  color: #94b265;
+  background-color: #2d9bbc;
+  border-radius: 4px;
+  font-size: 19px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
