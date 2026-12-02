@@ -5790,3 +5790,19 @@
     transform: scale(1.07);
   }
 }
+
+/* 2026-12-02 13:02:09 */
+.chip-muted-md-0209 {
+  margin: 41px;
+  padding: 9px;
+  color: #d3bf39;
+  background-color: #cd0033;
+  border-radius: 7px;
+  font-size: 20px;
+  box-shadow: 4px 1px 9px rgba(0, 0, 0, 0.9);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
