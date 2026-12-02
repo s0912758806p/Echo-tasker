@@ -5774,3 +5774,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-02 05:42:23 */
+.card-subtle-sm-4223 {
+  margin: 26px;
+  padding: 26px;
+  color: #52b623;
+  background-color: #b2235d;
+  border-radius: 4px;
+  font-size: 20px;
+  box-shadow: 2px 1px 1px rgba(0, 0, 0, 0.5);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.07);
+  }
+}
