@@ -5246,3 +5246,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-12-03 03:02:05 */
+.btn-accent-md-0205 {
+  margin: 3px;
+  padding: 1px;
+  color: #bc7ca0;
+  background-color: #c24c16;
+  border-radius: 8px;
+  font-size: 23px;
+  box-shadow: 5px 1px 5px rgba(0, 0, 0, 0.8);
+  transition: all 300ms ease;
+
+  &:hover {
+    transform: scale(1.10);
+  }
+}
