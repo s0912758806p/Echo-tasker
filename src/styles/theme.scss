@@ -5634,3 +5634,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-03 04:10:37 */
+.chip-primary-md-1037 {
+  margin: 40px;
+  padding: 18px;
+  color: #7c3847;
+  background-color: #81ca9e;
+  border-radius: 12px;
+  font-size: 16px;
+  box-shadow: 5px 1px 9px rgba(0, 0, 0, 0.8);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.07);
+  }
+}
