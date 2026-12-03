@@ -5666,3 +5666,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-03 09:58:35 */
+.tile-secondary-lg-5835 {
+  margin: 5px;
+  padding: 16px;
+  color: #910aaf;
+  background-color: #32a362;
+  border-radius: 3px;
+  font-size: 14px;
+  box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.3);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.07);
+  }
+}
