@@ -5294,3 +5294,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-12-04 22:29:25 */
+.tile-subtle-lg-2925 {
+  margin: 24px;
+  padding: 4px;
+  color: #41b38b;
+  background-color: #db5a9a;
+  border-radius: 17px;
+  font-size: 22px;
+  box-shadow: 5px 3px 3px rgba(0, 0, 0, 0.4);
+  transition: all 300ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
