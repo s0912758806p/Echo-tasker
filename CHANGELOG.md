@@ -75,3 +75,4 @@
 - 2026-11-28: tokens adjustment
 - 2026-11-30: utility class tweaks
 - 2026-12-02: utility class tweaks
+- 2026-12-05: theme refresh
