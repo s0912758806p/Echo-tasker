@@ -5806,3 +5806,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-05 18:33:58 */
+.panel-accent-lg-3358 {
+  margin: 20px;
+  padding: 28px;
+  color: #cdf9fd;
+  background-color: #650eee;
+  border-radius: 9px;
+  font-size: 22px;
+  box-shadow: 1px 1px 9px rgba(0, 0, 0, 0.5);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
