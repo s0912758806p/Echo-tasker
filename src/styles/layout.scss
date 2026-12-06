@@ -5326,3 +5326,19 @@
     transform: scale(1.14);
   }
 }
+
+/* 2026-12-06 22:11:46 */
+.btn-subtle-sm-1146 {
+  margin: 12px;
+  padding: 8px;
+  color: #89fab9;
+  background-color: #363173;
+  border-radius: 0px;
+  font-size: 24px;
+  box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.1);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
