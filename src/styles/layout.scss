@@ -5342,3 +5342,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-07 14:44:51 */
+.card-secondary-lg-4451 {
+  margin: 1px;
+  padding: 11px;
+  color: #fd5380;
+  background-color: #b60e8b;
+  border-radius: 19px;
+  font-size: 21px;
+  box-shadow: 2px 1px 9px rgba(0, 0, 0, 0.9);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
