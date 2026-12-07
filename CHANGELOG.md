@@ -76,3 +76,4 @@
 - 2026-11-30: utility class tweaks
 - 2026-12-02: utility class tweaks
 - 2026-12-05: theme refresh
+- 2026-12-07: spacing refinements
