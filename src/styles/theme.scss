@@ -5874,3 +5874,19 @@
     transform: scale(1.12);
   }
 }
+
+/* 2026-12-08 22:30:30 */
+.card-secondary-md-3030 {
+  margin: 45px;
+  padding: 16px;
+  color: #5dc406;
+  background-color: #d6a915;
+  border-radius: 1px;
+  font-size: 18px;
+  box-shadow: 2px 5px 3px rgba(0, 0, 0, 0.3);
+  transition: all 300ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
