@@ -5838,3 +5838,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-12-08 22:47:16 */
+.btn-ghost-sm-4716 {
+  margin: 25px;
+  padding: 11px;
+  color: #999672;
+  background-color: #784d4d;
+  border-radius: 5px;
+  font-size: 12px;
+  box-shadow: 4px 5px 1px rgba(0, 0, 0, 0.7);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
