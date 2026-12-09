@@ -5854,3 +5854,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-09 01:33:25 */
+.btn-subtle-md-3325 {
+  margin: 2px;
+  padding: 19px;
+  color: #f17865;
+  background-color: #a73959;
+  border-radius: 6px;
+  font-size: 22px;
+  box-shadow: 5px 4px 7px rgba(0, 0, 0, 0.4);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
