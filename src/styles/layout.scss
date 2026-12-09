@@ -5390,3 +5390,19 @@
     transform: scale(1.15);
   }
 }
+
+/* 2026-12-09 18:16:56 */
+.tag-secondary-lg-1656 {
+  margin: 1px;
+  padding: 22px;
+  color: #53dfdd;
+  background-color: #136a9f;
+  border-radius: 5px;
+  font-size: 14px;
+  box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.5);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
