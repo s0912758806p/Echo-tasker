@@ -5870,3 +5870,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-10 04:40:52 */
+.panel-ghost-md-4052 {
+  margin: 1px;
+  padding: 14px;
+  color: #53599d;
+  background-color: #f4b532;
+  border-radius: 11px;
+  font-size: 20px;
+  box-shadow: 3px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.07);
+  }
+}
