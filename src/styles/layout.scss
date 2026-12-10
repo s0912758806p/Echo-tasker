@@ -5406,3 +5406,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-10 00:10:24 */
+.hint-subtle-lg-1024 {
+  margin: 11px;
+  padding: 4px;
+  color: #fadc00;
+  background-color: #04f463;
+  border-radius: 6px;
+  font-size: 18px;
+  box-shadow: 4px 2px 2px rgba(0, 0, 0, 0.9);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
