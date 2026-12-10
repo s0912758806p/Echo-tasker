@@ -5422,3 +5422,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-10 00:30:31 */
+.badge-secondary-sm-3031 {
+  margin: 40px;
+  padding: 24px;
+  color: #1757fc;
+  background-color: #910b12;
+  border-radius: 8px;
+  font-size: 24px;
+  box-shadow: 2px 3px 1px rgba(0, 0, 0, 0.2);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
