@@ -5954,3 +5954,19 @@
     transform: scale(1.13);
   }
 }
+
+/* 2026-12-11 16:20:05 */
+.chip-ghost-sm-2005 {
+  margin: 5px;
+  padding: 17px;
+  color: #182a4b;
+  background-color: #b49f8b;
+  border-radius: 17px;
+  font-size: 22px;
+  box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.2);
+  transition: all 400ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
