@@ -5970,3 +5970,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-11 19:21:53 */
+.hint-primary-lg-2153 {
+  margin: 33px;
+  padding: 11px;
+  color: #ce1421;
+  background-color: #6d2b9f;
+  border-radius: 12px;
+  font-size: 21px;
+  box-shadow: 5px 1px 8px rgba(0, 0, 0, 0.4);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
