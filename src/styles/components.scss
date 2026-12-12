@@ -5982,3 +5982,19 @@
     transform: scale(1.12);
   }
 }
+
+/* 2026-12-12 22:49:42 */
+.tag-primary-md-4942 {
+  margin: 14px;
+  padding: 18px;
+  color: #949ce7;
+  background-color: #82cd9e;
+  border-radius: 12px;
+  font-size: 24px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
