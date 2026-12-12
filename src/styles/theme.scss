@@ -6018,3 +6018,19 @@
     transform: scale(1.14);
   }
 }
+
+/* 2026-12-12 06:55:24 */
+.tile-muted-sm-5524 {
+  margin: 15px;
+  padding: 20px;
+  color: #20ac2b;
+  background-color: #d9f7cd;
+  border-radius: 5px;
+  font-size: 15px;
+  box-shadow: 3px 5px 8px rgba(0, 0, 0, 0.7);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.15);
+  }
+}
