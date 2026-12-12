@@ -5966,3 +5966,19 @@
     transform: scale(1.05);
   }
 }
+
+/* 2026-12-12 20:14:35 */
+.badge-primary-md-1435 {
+  margin: 19px;
+  padding: 22px;
+  color: #df3563;
+  background-color: #fe9518;
+  border-radius: 13px;
+  font-size: 21px;
+  box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.2);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
