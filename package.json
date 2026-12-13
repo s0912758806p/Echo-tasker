@@ -1,6 +1,6 @@
 {
   "name": "echo-tasker",
-  "version": "1.0.262",
+  "version": "1.0.263",
   "description": "Automatic tool to keep GitHub repositories active",
   "main": "dist/index.js",
   "scripts": {
