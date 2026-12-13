@@ -6030,3 +6030,19 @@
     transform: scale(1.14);
   }
 }
+
+/* 2026-12-13 22:10:35 */
+.panel-secondary-md-1035 {
+  margin: 20px;
+  padding: 16px;
+  color: #e5a183;
+  background-color: #df1fe6;
+  border-radius: 0px;
+  font-size: 16px;
+  box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.3);
+  transition: all 300ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
