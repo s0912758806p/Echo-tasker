@@ -5486,3 +5486,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-13 06:38:16 */
+.tag-ghost-md-3816 {
+  margin: 13px;
+  padding: 19px;
+  color: #9a31e2;
+  background-color: #1fb054;
+  border-radius: 10px;
+  font-size: 20px;
+  box-shadow: 4px 2px 5px rgba(0, 0, 0, 0.2);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
