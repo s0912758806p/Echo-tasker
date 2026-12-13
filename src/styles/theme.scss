@@ -6050,3 +6050,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2026-12-13 13:59:05 */
+.hint-ghost-md-5905 {
+  margin: 48px;
+  padding: 10px;
+  color: #a11965;
+  background-color: #899b1e;
+  border-radius: 3px;
+  font-size: 19px;
+  box-shadow: 2px 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
