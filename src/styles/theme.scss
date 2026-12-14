@@ -6082,3 +6082,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-14 05:49:52 */
+.tile-accent-lg-4952 {
+  margin: 7px;
+  padding: 24px;
+  color: #f0bfed;
+  background-color: #27b132;
+  border-radius: 2px;
+  font-size: 23px;
+  box-shadow: 1px 5px 1px rgba(0, 0, 0, 0.3);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
