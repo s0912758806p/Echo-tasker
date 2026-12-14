@@ -6066,3 +6066,19 @@
     transform: scale(1.14);
   }
 }
+
+/* 2026-12-14 00:43:59 */
+.hint-accent-sm-4359 {
+  margin: 18px;
+  padding: 1px;
+  color: #b4aaf1;
+  background-color: #724b03;
+  border-radius: 7px;
+  font-size: 24px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.7);
+  transition: all 400ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
