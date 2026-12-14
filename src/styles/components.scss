@@ -6046,3 +6046,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-14 03:10:46 */
+.panel-primary-lg-1046 {
+  margin: 37px;
+  padding: 20px;
+  color: #2dd540;
+  background-color: #27e14d;
+  border-radius: 11px;
+  font-size: 21px;
+  box-shadow: 4px 5px 8px rgba(0, 0, 0, 0.1);
+  transition: all 400ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
