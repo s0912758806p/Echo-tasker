@@ -5550,3 +5550,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-15 10:37:03 */
+.tile-secondary-md-3703 {
+  margin: 25px;
+  padding: 16px;
+  color: #de070a;
+  background-color: #ee4c26;
+  border-radius: 10px;
+  font-size: 21px;
+  box-shadow: 2px 1px 4px rgba(0, 0, 0, 0.9);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
