@@ -79,3 +79,4 @@
 - 2026-12-07: spacing refinements
 - 2026-12-08: spacing refinements
 - 2026-12-13: tokens adjustment
+- 2026-12-15: tokens adjustment
