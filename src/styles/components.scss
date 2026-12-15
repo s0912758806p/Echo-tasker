@@ -6094,3 +6094,19 @@
     transform: scale(1.10);
   }
 }
+
+/* 2026-12-15 04:00:11 */
+.tile-primary-lg-0011 {
+  margin: 23px;
+  padding: 13px;
+  color: #dbbee8;
+  background-color: #c67d2e;
+  border-radius: 13px;
+  font-size: 18px;
+  box-shadow: 4px 2px 4px rgba(0, 0, 0, 0.6);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
