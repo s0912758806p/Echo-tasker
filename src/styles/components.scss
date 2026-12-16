@@ -6126,3 +6126,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-16 07:29:12 */
+.card-ghost-sm-2912 {
+  margin: 31px;
+  padding: 19px;
+  color: #2e0f57;
+  background-color: #1e4dd3;
+  border-radius: 12px;
+  font-size: 20px;
+  box-shadow: 4px 3px 4px rgba(0, 0, 0, 0.5);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.09);
+  }
+}
