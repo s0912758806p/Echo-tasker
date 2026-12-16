@@ -81,3 +81,4 @@
 - 2026-12-13: tokens adjustment
 - 2026-12-15: tokens adjustment
 - 2026-12-16: utility class tweaks
+- 2026-12-16: spacing refinements
