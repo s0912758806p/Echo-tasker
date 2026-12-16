@@ -5614,3 +5614,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-16 20:48:54 */
+.badge-ghost-md-4854 {
+  margin: 24px;
+  padding: 29px;
+  color: #65a17f;
+  background-color: #a51f7d;
+  border-radius: 3px;
+  font-size: 19px;
+  box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.4);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
