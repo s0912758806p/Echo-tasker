@@ -5646,3 +5646,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-17 15:44:44 */
+.badge-muted-md-4444 {
+  margin: 38px;
+  padding: 28px;
+  color: #dcaab3;
+  background-color: #9c4556;
+  border-radius: 16px;
+  font-size: 14px;
+  box-shadow: 3px 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
