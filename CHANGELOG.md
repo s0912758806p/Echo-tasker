@@ -84,3 +84,4 @@
 - 2026-12-16: spacing refinements
 - 2026-12-16: theme refresh
 - 2026-12-17: tokens adjustment
+- 2026-12-17: utility class tweaks
