@@ -6190,3 +6190,19 @@
     transform: scale(1.15);
   }
 }
+
+/* 2026-12-18 18:29:56 */
+.hint-accent-md-2956 {
+  margin: 31px;
+  padding: 20px;
+  color: #33cc03;
+  background-color: #1f5c4e;
+  border-radius: 11px;
+  font-size: 13px;
+  box-shadow: 4px 2px 10px rgba(0, 0, 0, 0.2);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.09);
+  }
+}
