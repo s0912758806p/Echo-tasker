@@ -5678,3 +5678,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2026-12-19 09:58:35 */
+.badge-secondary-md-5835 {
+  margin: 12px;
+  padding: 9px;
+  color: #4fa88b;
+  background-color: #1caef5;
+  border-radius: 1px;
+  font-size: 23px;
+  box-shadow: 3px 2px 5px rgba(0, 0, 0, 0.7);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
