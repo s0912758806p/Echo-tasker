@@ -5710,3 +5710,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-19 18:23:02 */
+.panel-secondary-sm-2302 {
+  margin: 1px;
+  padding: 20px;
+  color: #b95393;
+  background-color: #51bbe0;
+  border-radius: 19px;
+  font-size: 23px;
+  box-shadow: 1px 3px 8px rgba(0, 0, 0, 0.9);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
