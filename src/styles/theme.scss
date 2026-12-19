@@ -6258,3 +6258,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2026-12-19 15:56:54 */
+.badge-ghost-lg-5654 {
+  margin: 42px;
+  padding: 27px;
+  color: #09dae4;
+  background-color: #516069;
+  border-radius: 1px;
+  font-size: 15px;
+  box-shadow: 5px 2px 8px rgba(0, 0, 0, 0.4);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
