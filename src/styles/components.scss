@@ -6270,3 +6270,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-20 11:11:44 */
+.btn-accent-sm-1144 {
+  margin: 11px;
+  padding: 27px;
+  color: #bc6ddf;
+  background-color: #6270b9;
+  border-radius: 1px;
+  font-size: 12px;
+  box-shadow: 3px 4px 9px rgba(0, 0, 0, 0.8);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
