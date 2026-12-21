@@ -6334,3 +6334,19 @@
     transform: scale(1.10);
   }
 }
+
+/* 2026-12-21 06:35:25 */
+.hint-ghost-sm-3525 {
+  margin: 30px;
+  padding: 8px;
+  color: #830470;
+  background-color: #0ca0db;
+  border-radius: 3px;
+  font-size: 17px;
+  box-shadow: 5px 1px 3px rgba(0, 0, 0, 0.6);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
