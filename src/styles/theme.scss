@@ -6290,3 +6290,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-21 13:40:20 */
+.btn-muted-md-4020 {
+  margin: 12px;
+  padding: 11px;
+  color: #59f465;
+  background-color: #f7a3c2;
+  border-radius: 11px;
+  font-size: 12px;
+  box-shadow: 4px 2px 5px rgba(0, 0, 0, 0.2);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
