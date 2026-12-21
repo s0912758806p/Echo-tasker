@@ -6306,3 +6306,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-21 23:19:49 */
+.panel-subtle-lg-1949 {
+  margin: 29px;
+  padding: 1px;
+  color: #ed487d;
+  background-color: #8289b0;
+  border-radius: 8px;
+  font-size: 23px;
+  box-shadow: 1px 3px 6px rgba(0, 0, 0, 0.1);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
