@@ -6350,3 +6350,19 @@
     transform: scale(1.12);
   }
 }
+
+/* 2026-12-21 20:37:33 */
+.badge-accent-lg-3733 {
+  margin: 1px;
+  padding: 6px;
+  color: #4ea884;
+  background-color: #74c511;
+  border-radius: 2px;
+  font-size: 23px;
+  box-shadow: 3px 1px 1px rgba(0, 0, 0, 0.9);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.09);
+  }
+}
