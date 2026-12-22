@@ -6338,3 +6338,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-22 17:35:16 */
+.tile-ghost-sm-3516 {
+  margin: 4px;
+  padding: 26px;
+  color: #da99f9;
+  background-color: #f027ac;
+  border-radius: 8px;
+  font-size: 24px;
+  box-shadow: 5px 2px 8px rgba(0, 0, 0, 0.7);
+  transition: all 200ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
