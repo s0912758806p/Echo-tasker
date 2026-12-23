@@ -5742,3 +5742,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-23 20:21:02 */
+.hint-primary-sm-2102 {
+  margin: 4px;
+  padding: 5px;
+  color: #51ae3e;
+  background-color: #16f2d8;
+  border-radius: 12px;
+  font-size: 13px;
+  box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.3);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
