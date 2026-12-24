@@ -6446,3 +6446,19 @@
     transform: scale(1.06);
   }
 }
+
+/* 2026-12-24 20:09:27 */
+.tag-muted-lg-0927 {
+  margin: 41px;
+  padding: 11px;
+  color: #cdd12b;
+  background-color: #4361a3;
+  border-radius: 7px;
+  font-size: 22px;
+  box-shadow: 5px 4px 8px rgba(0, 0, 0, 0.5);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
