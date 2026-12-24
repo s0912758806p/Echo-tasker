@@ -6414,3 +6414,19 @@
     transform: scale(1.08);
   }
 }
+
+/* 2026-12-24 13:05:56 */
+.chip-subtle-md-0556 {
+  margin: 26px;
+  padding: 8px;
+  color: #c86607;
+  background-color: #34ffbd;
+  border-radius: 11px;
+  font-size: 18px;
+  box-shadow: 2px 1px 8px rgba(0, 0, 0, 0.3);
+  transition: all 400ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
