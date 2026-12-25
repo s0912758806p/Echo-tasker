@@ -6478,3 +6478,19 @@
     transform: scale(1.10);
   }
 }
+
+/* 2026-12-25 11:28:56 */
+.panel-primary-sm-2856 {
+  margin: 23px;
+  padding: 24px;
+  color: #2b3361;
+  background-color: #db8c13;
+  border-radius: 7px;
+  font-size: 19px;
+  box-shadow: 3px 1px 2px rgba(0, 0, 0, 0.3);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
