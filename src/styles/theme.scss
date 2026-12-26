@@ -6402,3 +6402,19 @@
     transform: scale(1.10);
   }
 }
+
+/* 2026-12-26 14:48:45 */
+.chip-muted-lg-4845 {
+  margin: 25px;
+  padding: 3px;
+  color: #2f66aa;
+  background-color: #323b41;
+  border-radius: 0px;
+  font-size: 18px;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.8);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.07);
+  }
+}
