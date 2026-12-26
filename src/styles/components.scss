@@ -6526,3 +6526,19 @@
     transform: scale(1.15);
   }
 }
+
+/* 2026-12-26 07:53:04 */
+.hint-muted-lg-5304 {
+  margin: 8px;
+  padding: 22px;
+  color: #caf167;
+  background-color: #8fd699;
+  border-radius: 16px;
+  font-size: 19px;
+  box-shadow: 2px 1px 3px rgba(0, 0, 0, 0.9);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
