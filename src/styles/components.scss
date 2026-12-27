@@ -6590,3 +6590,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2026-12-27 18:50:28 */
+.card-primary-md-5028 {
+  margin: 29px;
+  padding: 27px;
+  color: #2e7f22;
+  background-color: #64eca2;
+  border-radius: 20px;
+  font-size: 24px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.3);
+  transition: all 700ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
