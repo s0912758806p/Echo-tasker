@@ -6450,3 +6450,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2026-12-29 00:28:23 */
+.tile-primary-md-2823 {
+  margin: 42px;
+  padding: 8px;
+  color: #d74553;
+  background-color: #2f5397;
+  border-radius: 13px;
+  font-size: 22px;
+  box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.7);
+  transition: all 800ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
