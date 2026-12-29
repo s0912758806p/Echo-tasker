@@ -5918,3 +5918,19 @@
     transform: scale(1.15);
   }
 }
+
+/* 2026-12-29 16:47:17 */
+.hint-secondary-md-4717 {
+  margin: 37px;
+  padding: 18px;
+  color: #9ac1a4;
+  background-color: #d465cc;
+  border-radius: 4px;
+  font-size: 19px;
+  box-shadow: 1px 1px 9px rgba(0, 0, 0, 0.2);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.13);
+  }
+}
