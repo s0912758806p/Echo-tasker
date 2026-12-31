@@ -88,3 +88,4 @@
 - 2026-12-17: minor style updates
 - 2026-12-17: tokens adjustment
 - 2026-12-28: utility class tweaks
+- 2026-12-31: spacing refinements
