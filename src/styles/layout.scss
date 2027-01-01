@@ -6046,3 +6046,19 @@
     transform: scale(1.12);
   }
 }
+
+/* 2027-01-01 08:57:23 */
+.hint-primary-sm-5723 {
+  margin: 45px;
+  padding: 3px;
+  color: #3b4d53;
+  background-color: #cc9815;
+  border-radius: 20px;
+  font-size: 23px;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.8);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.09);
+  }
+}
