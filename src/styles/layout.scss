@@ -6062,3 +6062,19 @@
     transform: scale(1.09);
   }
 }
+
+/* 2027-01-01 11:42:15 */
+.badge-ghost-sm-4215 {
+  margin: 2px;
+  padding: 3px;
+  color: #a9f748;
+  background-color: #56e1a5;
+  border-radius: 1px;
+  font-size: 22px;
+  box-shadow: 5px 2px 2px rgba(0, 0, 0, 0.8);
+  transition: all 300ms ease;
+
+  &:hover {
+    transform: scale(1.14);
+  }
+}
