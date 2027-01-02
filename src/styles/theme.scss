@@ -6514,3 +6514,19 @@
     transform: scale(1.07);
   }
 }
+
+/* 2027-01-02 07:47:31 */
+.panel-muted-sm-4731 {
+  margin: 42px;
+  padding: 11px;
+  color: #c6cafa;
+  background-color: #33dd96;
+  border-radius: 9px;
+  font-size: 16px;
+  box-shadow: 4px 2px 10px rgba(0, 0, 0, 0.7);
+  transition: all 400ms ease;
+
+  &:hover {
+    transform: scale(1.11);
+  }
+}
