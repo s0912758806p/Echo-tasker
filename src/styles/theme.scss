@@ -6530,3 +6530,19 @@
     transform: scale(1.11);
   }
 }
+
+/* 2027-01-02 16:33:02 */
+.tag-primary-lg-3302 {
+  margin: 45px;
+  padding: 26px;
+  color: #260e9c;
+  background-color: #ce57e7;
+  border-radius: 14px;
+  font-size: 13px;
+  box-shadow: 5px 1px 8px rgba(0, 0, 0, 0.1);
+  transition: all 600ms ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
