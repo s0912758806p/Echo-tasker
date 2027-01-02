@@ -6094,3 +6094,19 @@
     transform: scale(1.14);
   }
 }
+
+/* 2027-01-02 20:14:02 */
+.hint-muted-md-1402 {
+  margin: 35px;
+  padding: 26px;
+  color: #ec2958;
+  background-color: #544f34;
+  border-radius: 1px;
+  font-size: 12px;
+  box-shadow: 3px 5px 4px rgba(0, 0, 0, 0.6);
+  transition: all 500ms ease;
+
+  &:hover {
+    transform: scale(1.15);
+  }
+}
